@@ -1,3 +1,5 @@
+**Archived** This was kinda of a nice workflow tool in its time, but there are much better tools out there now. Rex pretty much makes this obsolete.
+
 # Atelier Go
 
 Atelier Go is a workspace launcher and session manager that focuses on supporting a native terminal experience free of multiplexers like Tmux.
